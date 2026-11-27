@@ -6,8 +6,6 @@ This repository carries the releases only (packages, binaries, container image, 
 
 Free for up to 10 active users; a licence raises that.
 
-> Status: release candidates for the first release. The apt / dnf repository and the `releases/latest` download links below start working with the first stable release, `v0.1.0`; until then, take the files from the newest pre-release on the [releases page](https://github.com/fpenezic/ssh-tool-catalog-releases/releases).
-
 ## What it does
 
 - **One shared list, always current**: folders, connections, forwards with bookmarks, placeholders for credentials, networks and jump hosts, documentation in Markdown. ssh-tool stays attached and sees changes within moments.
@@ -103,6 +101,10 @@ Each release has `SHA256SUMS` for every file:
 ```bash
 sha256sum -c --ignore-missing SHA256SUMS
 ```
+
+## Support
+
+Questions and problems: [issues of the ssh-tool repository](https://github.com/fpenezic/ssh-tool/issues).
 
 ## Versions
 
